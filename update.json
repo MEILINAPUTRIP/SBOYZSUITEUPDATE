@@ -1,0 +1,13 @@
+
+{
+  "enabled": true,
+  "version": "7.0",
+  "versionCode": 7.0,
+  "title": "Menemukan versi baru",
+  "releaseDate": "30 November 2026",
+  "changelog": [
+    "Pembaruan tampilan SBOYZ SUITE"
+  ],
+  "downloadUrl": "https://github.com/MEILINAPUTRIP/SBFAKE/releases",
+  "forceUpdate": false
+}
