@@ -2,12 +2,16 @@
 {
   "enabled": true,
   "version": "8.0",
-  "versionCode": 8.0,
+  "versionCode": 8,
   "title": "Menemukan versi baru",
   "releaseDate": "30 November 2026",
   "changelog": [
-    "Pembaruan tampilan SBOYZ SUITE"
+    "Pembaruan tampilan SBOYZ SUITE",
+    "Pembaruan sistem download internal",
+    "Progress download APK",
+    "Perbaikan kompatibilitas Android 16",
+    "Optimasi sistem instalasi update"
   ],
-  "downloadUrl": "https://github.com/MEILINAPUTRIP/SBFAKE/releases",
+  "downloadUrl": "https://github.com/MEILINAPUTRIP/SBOYZSUITEUPDATE/releases/download/v8.0/SBOYZ-SUITE-v8.0.apk",
   "forceUpdate": false
 }
